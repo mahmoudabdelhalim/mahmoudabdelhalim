@@ -5,8 +5,8 @@
   <a href="https://mahmoudabdelhalim.com/"><img src="https://img.shields.io/badge/Website-mahmoudabdelhalim.com-000000?style=for-the-badge&logo=googlechrome&logoColor=white" alt="Personal website"></a>
   <a href="https://grandercodes.com/"><img src="https://img.shields.io/badge/Company-grandercodes.com-1F6FEB?style=for-the-badge&logo=googlechrome&logoColor=white" alt="Grander-Codes website"></a>
   <br>
-  <a href="mailto:you@example.com"><img src="https://img.shields.io/badge/Email-D14836?style=for-the-badge&logo=gmail&logoColor=white" alt="Email"></a>
-  <a href="https://www.linkedin.com/in/your-handle"><img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn"></a>
+  <a href="mailto:mahmoud@grandercodes.com"><img src="https://img.shields.io/badge/Email-D14836?style=for-the-badge&logo=gmail&logoColor=white" alt="Email"></a>
+  <a href="https://www.linkedin.com/in/mahmoud-abd-elhalim/"><img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn"></a>
 </p>
 
 ---
