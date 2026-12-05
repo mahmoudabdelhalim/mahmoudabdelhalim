@@ -64,10 +64,10 @@
 
 ### 📊 GitHub stats
 
-<p align="center">
+<!-- <p align="center">
   <img src="https://github-profile-summary-cards.vercel.app/api/cards/stats?username=mahmoudabdelhalim&theme=github_dark" height="165" alt="GitHub stats">
   <img src="https://github-profile-summary-cards.vercel.app/api/cards/most-commit-language?username=mahmoudabdelhalim&theme=github_dark" height="165" alt="Top languages">
-</p>
+</p> -->
 <p align="center">
   <img src="https://streak-stats.demolab.com?user=mahmoudabdelhalim&theme=github-dark-blue&hide_border=true" alt="GitHub streak">
 </p>
